@@ -13,10 +13,10 @@
         </div>
         <div>
             <ul class="nav-items">
-                <li><a class="active" href="index.html">HOME</a></li>
-                <li><a href="about.html">ABOUT</a></li>
-                <li><a href="projects.html">PROJECTS</a></li>
-                <li><a href="contact.html">CONTACT</a></li>
+                <li><a class="active" href="#hero">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#project-s">PROJECTS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
             </ul>
         </div>
     </section>
@@ -29,7 +29,7 @@
                     <h3 id="h3-1">digital</h3><h3>experiences.</h3>
                 </div>
             <p>I'm a beginner web developer learning to create<br/>clean and useful websites.</p>
-            <button class="b1">View my work</button>
+            <button class="b1"><a href="#project-s"></a>View my work</button>
             <button class="b2">Contact me</button>
         </div>
         <div>
@@ -38,6 +38,136 @@
     </section>
 
     <section id="about">
+        <section id="journey">
+            <div class="jrn-text">
+                <h3 class="active">ABOUT</h3>
+                <p>I'm Nitish Tripathy, a passionate web<br/>developer who loves turning ideas<br/>into functional and user-friendly websites.<br/>
+                I'm currently building my skills in HTML, CSS,<br/>JavaScript, and backend development while working<br/>on personal projects to put my learning into practice.
+            </div>
+            <div class="jrn-text-1">
+                <h3 class="active">SKILLS</h3>
+                <div class="skills">
+                    <img src="img/html_logo.png" alt="">
+                    <div>
+                        <h2>HTML</h2>
+                        <p>----------------------------------------------------</p>
+                    </div>
+                    <h3>90%</h3>
+                </div>
+                <div class="skills">
+                    <img src="img/css_logo.png" alt="">
+                    <div>
+                        <h2>CSS</h2>
+                        <p>-----------------------------</p>
+                    </div>
+                    <h3 class="h3-1">50%</h3>    
+                </div>
+                <div class="skills">
+                    <img src="img/javascript-logo.png" alt="">
+                    <div>
+                        <h2>JavaScript</h2>
+                        <p>-</p>
+                    </div>
+                    <h3>10%</h3>
+                </div>
+                <div class="skills">
+                    <img src="img/responsive-design.png" alt="">
+                    <div>
+                        <h2>Responsive Design</h2>
+                        <p>-----------------------------------</p>
+                    </div>
+                    <h3>70%</h3>
+                </div>
+            </div>
+        </section>
+        <section id="goals">
+            <img src="img/target.png" alt="">
+            <div class="goals-pad">
+                <h1>My Goals</h1>
+                <p>Keep learning, building great projects, <br/> and grow as a full-stack developer.</p>
+            </div>
+            <img src="img/growth.png" alt="">
+    </section>
+    </section>
+
+    <section id="project-s">
+        <div class="jrn-text">
+                <h3 class="active">PROJECT</h3>
+        </div>
+        <div class="selected-proj">
+            <div class="proj-portfolio">
+                <img src="img/Screenshot 2026-12-25 222559.png" alt="">
+                <div class="proj-port-text">
+                    <h1>Portfolio Website</h1>
+                    <p>A personal portfolio<br>website template</p>
+                    <button><a href="#hero">View Project</a></button>
+                </div>
+            </div>
+            <div class="proj-portfolio">
+                <img src="img/LittleBite Restaurant Homepage Mockup.png" alt="">
+                <div class="proj-port-text">
+                    <h1>Resturant Page</h1>
+                    <p>A modern resturant<br>website design</p>
+                    <button><a href="#">View Project</a></button>
+                </div>
+            </div>
+            <div class="proj-portfolio">
+                <img src="img/coming_soon.png" alt="">
+                <div class="proj-port-text">
+                    <h1>Coming Soon</h1>
+                    <p>A coffee shop website design<br>(Under Development)</p>
+                    <button><a href="#">View Project</a></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <section id="hero">
+            <div class="hero-text-c">
+                    <div class="h3">
+                        <h3 class="active">CONTACT</h3><h3 id="h3-0">ME</h3>
+                    </div>
+                <p>I love to here from you! Feel free to reach out<br/>through any of the platform below</p>
+                <div id="social">
+                    <div class="link">
+                        <img src="img/email_logo.png" alt="">
+                        <div class="link-c">
+                            <p>E-mail</p>
+                            <p><a href="#">nitishtripathy36@gmail.com</a></p> 
+                        </div>
+                    </div>
+                    <div class="link">
+                        <img src="img/linkedin.png" alt="">
+                        <div class="link-c">
+                            <p>Linked In</p>
+                            <p><a href="#">/nitishtripathy</a></p>
+                        </div>
+                    </div>
+                    <div class="link">
+                        <img src="img/github-sign.png" alt="">
+                        <div class="link-c">
+                            <p>GitHub</p>
+                            <p><a href="#">@nitish-web7</a></p>      
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send Message</h2>
+                <form>
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                    <input type="text" placeholder="Subject">
+                    <textarea placeholder="Your Message"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </section>
+
+    <!-- <section id="about">
         <div class="abt-text">
             <h1 class="active">A little about me</h1>
             <p>I'm a passionate learner, currently exploring web development<br>HTML and CSS. I love building simple,clean and responsive<br>website, and I'm excited to keep improving my skills</p>
@@ -47,9 +177,9 @@
                 <h2 class="h2-3">Responsive Design</h2>
             </div>
         </div>
-    </section>
+    </section> -->
 
-    <section id="project">
+    <!-- <section id="project">
         <div class="proj-text">
             <h1 class="active">Selected Projects</h1>
         </div>
@@ -79,7 +209,7 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
     <footer>
         <h1>© 2026 Nitish Tripathy</h1>
