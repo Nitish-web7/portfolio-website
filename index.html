@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+
     <title>PORTFOLIO</title>
 </head>
 <body>
@@ -12,12 +14,16 @@
             <h1 class="active">NITISH TRIPATHY</h1>
         </div>
         <div>
-            <ul class="nav-items">
-                <li><a class="active" href="#hero">Home</a></li>
+            <ul class="nav-items" id="nav-items">
+                <li><a href="#hero">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#project-s">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a href="#" id="close">X</a></li>
             </ul>
+        </div>
+        <div id="mobile">
+            <i id="bar" class="fas fa-outdent"></i>
         </div>
     </section>
 
@@ -29,8 +35,8 @@
                     <h3 id="h3-1">digital</h3><h3>experiences.</h3>
                 </div>
             <p>I'm a beginner web developer learning to create<br/>clean and useful websites.</p>
-            <button class="b1"><a href="#project-s"></a>View my work</button>
-            <button class="b2">Contact me</button>
+            <button class="b1"><a href="#project-s">View my work</a></button>
+            <button class="b2"> <a href="#contact">Contact me</a></button>
         </div>
         <div>
             <img src="img/Curly-Haired Avatar with Sage Accents.png" alt="">
@@ -123,7 +129,6 @@
     </section>
 
     <section id="contact">
-        <section id="hero">
             <div class="hero-text-c">
                     <div class="h3">
                         <h3 class="active">Contact</h3><h3 id="h3-0">Me</h3>
@@ -164,7 +169,6 @@
                     <button type="submit">Send Message</button>
                 </form>
             </div>
-        </section>
     </section>
 
     <!-- <section id="about">
@@ -214,5 +218,7 @@
     <footer>
         <h1>© 2026 Nitish Tripathy</h1>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
